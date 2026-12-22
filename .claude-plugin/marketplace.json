@@ -17,6 +17,11 @@
       "name": "gh-status",
       "source": "./plugins/gh-status",
       "description": "Sidepanel med status på åpne PR-er og bygg på GitHub. Oppdateres hvert minutt; /gh-status åpner panelet."
+    },
+    {
+      "name": "i-have-adhd",
+      "source": { "source": "github", "repo": "ayghri/i-have-adhd" },
+      "description": "ADHD-vennlige svar av ayghri: neste handling først, nummererte steg og ingen sidespor. /i-have-adhd slår på, «stop adhd mode» slår av."
     }
   ]
 }
